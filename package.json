@@ -27,7 +27,7 @@
     "classnames": "2.5.1",
     "date-fns": "4.1.0",
     "gsap": "^3.12.7",
-    "next": "15.1.7",
+    "next": "15.1.11",
     "next-sanity": "9.8.59",
     "next-seo": "^6.6.0",
     "react": "19.0.0",
