@@ -1,4 +1,5 @@
 import './globals.css'
+import {Analytics} from '@vercel/analytics/next'
 import {IBM_Plex_Mono, Inter, PT_Serif} from 'next/font/google'
 
 const serif = PT_Serif({
@@ -22,7 +23,10 @@ const mono = IBM_Plex_Mono({
 export default async function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html lang="en" className={`${mono.variable} ${sans.variable} ${serif.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   )
 }
